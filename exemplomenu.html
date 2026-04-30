@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: poppins;
+            background-color: #f1f8e9;
+            color: #8d6e63;
+            line-height: 1.6;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            margin-top: 30px;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            margin: 30px auto;
+            display: block;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+            border-radius: 500px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .topo {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .banner {
+            background: linear-gradient(140deg, #2e7d32, #66bb6a);
+            color: whitesmoke;
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 0 0 10px 10px;
+        }
+
+        .banner h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .menu {
+            background-color: #f1f8e9;
+            border-bottom: 1px solid #8d6e63;
+        }
+
+        .menu ul {
+            display: inline-block;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .menu li {
+            margin: 0;
+        }
+
+        .menu a {
+            display: block;
+            padding: 18px 22px;
+            text-decoration: none;
+            color: #8d6e63;
+            font-weight: bold;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .menu a:hover {
+            background-color: #8d6e63;
+            color: #fff;
+        }
+
+        .conteudo {
+            padding: 40px 0;
+        }
+
+        .destaque {
+            background-color: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0,
+                    0, 0.08);
+            text-align: center;
+        }
+
+        .destaque h2 {
+            font-size: 2rem;
+            color: #8d6e63;
+            margin-bottom: 15px;
+        }
+
+        .destaque p {
+            font-size: 1rem;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            color: #555;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #66bb6a;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .conteudo {
+            padding: 40px 0;
+        }
+
+        .destaque {
+            background-color: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0,
+                    0, 0.08);
+            text-align: center;
+        }
+
+        .destaque h2 {
+            font-size: 2rem;
+            color: #8d6e63;
+            margin-bottom: 15px;
+        }
+
+        .destaque p {
+            font-size: 1rem;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            color: #555;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #66bb6a;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .conteudo {
+            padding: 40px 0;
+        }
+
+        .destaque {
+            background-color: #fff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0,
+                    0, 0.08);
+            text-align: center;
+        }
+
+        .destaque h2 {
+            font-size: 2rem;
+            color: #8d6e63;
+            margin-bottom: 15px;
+        }
+
+        .destaque p {
+            font-size: 1rem;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            color: #555;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #66bb6a;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .botao:hover {
+            background-color: #8d6e63;
+        }
+    </style>
+    <header class="topo">
+
+        <div class="container">
+
+            <div class="banner">
+                <img src="img/logo1.png" alt="imagem">
+                <h1>WM Supermercados</h1>
+                <p>Que bom que veio, fique a vontade...</p>
+
+            </div>
+        </div>
+        <nav class="menu">
+            <div class="container">
+                <ul>
+
+
+                    <li><a href="cadastroUsuario.html">Usuário</a></li>
+                    <li><a href="cadastrodefuncionarios.html">Funcionários</a></li>
+                    <li><a href="cadastrodeprodutos.html">Produtos</a></li>
+                    <li><a href="cadastrocliente.html">Clientes</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                    <li><a href="index.html" class="social-btn exit"><i class="fas fa-sign-out-alt"></i> Exit</a></li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main class="conteudo">
+
+        <div class="container">
+            <section class="destaque">
+                <h2>Bem-vindo, Colaborador</h2>
+                <p>
+
+                    Prezados colaboradores,
+
+                    Cada um de vocês é parte essencial do nosso sucesso. O empenho, a dedicação e o compromisso
+                    demonstrados diariamente fazem toda a diferença e nos impulsionam a alcançar resultados cada vez
+                    melhores.
+
+                    Continuem acreditando no seu potencial, enfrentando desafios com coragem e buscando sempre evoluir.
+                    Juntos, somos mais fortes e capazes de superar qualquer obstáculo.
+
+                    Obrigado por fazerem parte desta jornada. Vamos em frente, com foco, determinação e espírito de
+                    equipe!
+
+                    Sinta-se em casa 😊
+
+                </p>
+                <a href="http:www.google.com.br" class="botao">Ver Mais</a>
+            </section>
+        </div>
+    </main>
+
+</body>
+
+</html>

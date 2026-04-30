@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: poppins;
+            background-color: #f1f8e9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .principal {
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            margin-top: 30px;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            margin: 30px auto;
+            display: block;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+            border-radius: 500PX;
+        }
+
+        h2 {
+            font-size: 25px;
+            color: #8d6e63;
+            margin: 20px;
+        }
+
+        p {
+            color: #8d6e63;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            font-size: 18px;
+            color: #8d6e63;
+            margin-bottom: 5px;
+            margin-left: 10px;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 25px;
+            border: none;
+            background: linear-gradient(to left, #f1f8e9, white);
+            font-size: 1em;
+        }
+
+        input[type="button"],
+        input[type="reset"] {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(to left, #66bb6a, #2e7d32);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            margin-top: 10px;
+            box-shadow: 0 0 15px rgba(69, 129, 224, 0.5);
+        }
+
+        input[type="button"]:hover {
+            background: #1d5eea;
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+
+        a {
+            color: #8d6e63;
+        }
+
+        input[type="reset"]:hover {
+            background: #ea1d1d;
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="principal">
+        <img src="img/logo1.png" alt="imagem">
+        <h2>Efetuar login</h2>
+        <p>Faça seu login aqui...</p>
+        <form>
+            <label>Usuário:</label>
+            <input type="text" id="login" placeholder="digite o nome de usuário" name="login" required>
+            <label>Senha:</label>
+
+            <input type="password" id="senha" placeholder="digite sua senha" name="senha" required>
+            <input type="button" value="LOGAR" id="entrar" onclick="enter()">
+            <input type="reset" value="LIMPAR" id="limpar">
+            <a href="cadastroUsuario.html" class="meu-linck">Ainda não sou Cadastrado...</a>
+        </form>
+
+    </div>
+    <script>
+        function enter() {
+            let login1 = document.getElementById('login').value;
+            let password1 = document.getElementById('senha').value;
+
+            if (login1 === "admin" && password1 === "empresa@2026") {
+                alert("Seja bem Vindo , " + login1);
+                window.location.href = "exemplomenu.html";
+            } else {
+                alert("Usuário ou Senha inválidos.")
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
